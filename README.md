@@ -71,4 +71,4 @@ Make sure you have Python 3.10+ and Node.js installed.
 - **Buildability Verdict**: **62%** of the apps are ready to be integrated into AI agent toolkits today. The remaining 38% are blocked—not due to lack of APIs, but due to **sales/enterprise gates** and **closed developer betas**.
 - **Easy Wins**: Developer infra platforms (Supabase, Vercel, Sentry) and Productivity suites (Linear, Notion, Airtable) are 100% self-serve and instantly buildable.
 
-*Created by Antigravity AI Agent for Kamal.*
+
