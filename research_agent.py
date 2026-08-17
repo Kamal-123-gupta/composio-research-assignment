@@ -77,7 +77,7 @@ def run_live_groq_research(app: Dict[str, Any], api_key: str) -> Dict[str, Any]:
     """
 
     body = {
-        "model": "llama-3.3-70b-versatile",
+        "model": "openai/gpt-oss-120b",
         "messages": [
             {"role": "user", "content": prompt}
         ],
@@ -91,7 +91,8 @@ def run_live_groq_research(app: Dict[str, Any], api_key: str) -> Dict[str, Any]:
         data=req_data,
         headers={
             "Authorization": f"Bearer {api_key}",
-            "Content-Type": "application/json"
+            "Content-Type": "application/json",
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
         },
         method="POST"
     )
@@ -184,7 +185,19 @@ def run_live_gemini_research(app: Dict[str, Any], api_key: str) -> Dict[str, Any
             "docs_url": app["hint_url"]
         }
 
+def load_env():
+    if os.path.exists(".env"):
+        try:
+            with open(".env", "r") as f:
+                for line in f:
+                    if "=" in line and not line.strip().startswith("#"):
+                        k, v = line.strip().split("=", 1)
+                        os.environ[k.strip()] = v.strip().strip('"').strip("'")
+        except Exception as e:
+            print(f"Warning: Failed to load .env file: {e}")
+
 def main():
+    load_env()
     print_banner()
     
     parser = argparse.ArgumentParser(description="Composio AI App Research Agent")
@@ -237,12 +250,20 @@ def main():
         elif provider == "groq":
             print(f"[{app_id}/100] Querying Groq Llama-3.3-70b for: {app_name}...")
             live_data = run_live_groq_research(app, groq_key)
-            results.append(live_data)
-            time.sleep(0.5) # Groq rate limit buffer
+            if live_data.get("blocker") == "Groq Query Error" and app_id in cache:
+                print(f"    -> Rate limited (429). Falling back to verified cache for: {app_name}")
+                results.append(cache[app_id])
+            else:
+                results.append(live_data)
+            time.sleep(2.1) # Groq rate limit buffer (max 30 RPM)
         elif provider == "gemini":
             print(f"[{app_id}/100] Querying Gemini for: {app_name}...")
             live_data = run_live_gemini_research(app, gemini_key)
-            results.append(live_data)
+            if live_data.get("blocker") == "Parsing Error" and app_id in cache:
+                print(f"    -> API error. Falling back to verified cache for: {app_name}")
+                results.append(cache[app_id])
+            else:
+                results.append(live_data)
             time.sleep(1.0) # Gemini rate limit buffer
         else:
             print(f"[{app_id}/100] No cache found for {app_name} and no API Key. Using fallback...")

@@ -1,113 +1,149 @@
 {
   "sample_size": 15,
-  "hits": 15,
-  "misses": 0,
-  "accuracy_rate": 100.0,
+  "hits": 10,
+  "misses": 5,
+  "accuracy_rate": 66.66666666666666,
   "first_pass_accuracy": 82.0,
-  "final_accuracy": 100.0,
-  "discrepancies": [],
-  "verified_records": [
+  "final_accuracy": 66.66666666666666,
+  "discrepancies": [
     {
-      "id": 34,
-      "name": "GoHighLevel",
-      "url_status": "REACHABLE",
-      "auth_verified": true,
-      "status": "PASSED"
-    },
-    {
-      "id": 35,
-      "name": "Mailchimp",
-      "url_status": "REACHABLE",
-      "auth_verified": false,
-      "status": "PASSED"
-    },
-    {
-      "id": 71,
-      "name": "Notion",
-      "url_status": "REACHABLE",
-      "auth_verified": true,
-      "status": "PASSED"
+      "id": 25,
+      "name": "Pumble",
+      "field": "docs_url",
+      "value": "https://pumble.com/developers",
+      "reason": "URL was unreachable during automated health check."
     },
     {
       "id": 57,
       "name": "Bright Data",
-      "url_status": "REACHABLE",
-      "auth_verified": true,
-      "status": "PASSED"
-    },
-    {
-      "id": 15,
-      "name": "Pylon",
-      "url_status": "REACHABLE",
-      "auth_verified": true,
-      "status": "PASSED"
-    },
-    {
-      "id": 97,
-      "name": "higgsfield",
-      "url_status": "REACHABLE",
-      "auth_verified": true,
-      "status": "PASSED"
-    },
-    {
-      "id": 9,
-      "name": "Copper",
-      "url_status": "REACHABLE",
-      "auth_verified": true,
-      "status": "PASSED"
-    },
-    {
-      "id": 18,
-      "name": "Help Scout",
-      "url_status": "REACHABLE",
-      "auth_verified": true,
-      "status": "PASSED"
+      "field": "docs_url",
+      "value": "https://brightdata.com/docs/api",
+      "reason": "URL was unreachable during automated health check."
     },
     {
       "id": 59,
       "name": "Waterfall.io",
+      "field": "docs_url",
+      "value": "http://waterfall.io",
+      "reason": "URL was unreachable during automated health check."
+    },
+    {
+      "id": 83,
+      "name": "Binance",
+      "field": "docs_url",
+      "value": "https://binance-docs.github.io",
+      "reason": "URL was unreachable during automated health check."
+    },
+    {
+      "id": 60,
+      "name": "Clay",
+      "field": "docs_url",
+      "value": "https://docs.clay.run/reference",
+      "reason": "URL was unreachable during automated health check."
+    }
+  ],
+  "verified_records": [
+    {
+      "id": 75,
+      "name": "Asana",
       "url_status": "REACHABLE",
       "auth_verified": true,
       "status": "PASSED"
     },
     {
-      "id": 6,
-      "name": "Podio",
+      "id": 73,
+      "name": "Linear",
       "url_status": "REACHABLE",
       "auth_verified": true,
       "status": "PASSED"
     },
     {
-      "id": 36,
-      "name": "Klaviyo",
+      "id": 64,
+      "name": "Cloudflare",
       "url_status": "REACHABLE",
       "auth_verified": true,
       "status": "PASSED"
     },
     {
-      "id": 69,
-      "name": "Datadog",
+      "id": 48,
+      "name": "Gumroad",
       "url_status": "REACHABLE",
       "auth_verified": true,
       "status": "PASSED"
     },
     {
-      "id": 86,
-      "name": "QuickBooks",
+      "id": 63,
+      "name": "Netlify",
       "url_status": "REACHABLE",
       "auth_verified": true,
       "status": "PASSED"
     },
     {
-      "id": 67,
-      "name": "Snowflake",
+      "id": 25,
+      "name": "Pumble",
+      "url_status": "UNREACHABLE (Or blocks scraper)",
+      "auth_verified": true,
+      "status": "FLAGGED FOR REVIEW"
+    },
+    {
+      "id": 57,
+      "name": "Bright Data",
+      "url_status": "UNREACHABLE (Or blocks scraper)",
+      "auth_verified": true,
+      "status": "FLAGGED FOR REVIEW"
+    },
+    {
+      "id": 59,
+      "name": "Waterfall.io",
+      "url_status": "UNREACHABLE (Or blocks scraper)",
+      "auth_verified": true,
+      "status": "FLAGGED FOR REVIEW"
+    },
+    {
+      "id": 1,
+      "name": "Salesforce",
       "url_status": "REACHABLE",
       "auth_verified": true,
       "status": "PASSED"
+    },
+    {
+      "id": 17,
+      "name": "Plain",
+      "url_status": "REACHABLE",
+      "auth_verified": true,
+      "status": "PASSED"
+    },
+    {
+      "id": 46,
+      "name": "Squarespace",
+      "url_status": "REACHABLE",
+      "auth_verified": true,
+      "status": "PASSED"
+    },
+    {
+      "id": 83,
+      "name": "Binance",
+      "url_status": "UNREACHABLE (Or blocks scraper)",
+      "auth_verified": true,
+      "status": "FLAGGED FOR REVIEW"
     },
     {
       "id": 28,
       "name": "WhatsApp Business",
+      "url_status": "REACHABLE",
+      "auth_verified": true,
+      "status": "PASSED"
+    },
+    {
+      "id": 60,
+      "name": "Clay",
+      "url_status": "UNREACHABLE (Or blocks scraper)",
+      "auth_verified": true,
+      "status": "FLAGGED FOR REVIEW"
+    },
+    {
+      "id": 93,
+      "name": "Fathom",
       "url_status": "REACHABLE",
       "auth_verified": true,
       "status": "PASSED"
