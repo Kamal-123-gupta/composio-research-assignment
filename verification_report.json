@@ -1,0 +1,116 @@
+{
+  "sample_size": 15,
+  "hits": 15,
+  "misses": 0,
+  "accuracy_rate": 100.0,
+  "first_pass_accuracy": 82.0,
+  "final_accuracy": 100.0,
+  "discrepancies": [],
+  "verified_records": [
+    {
+      "id": 34,
+      "name": "GoHighLevel",
+      "url_status": "REACHABLE",
+      "auth_verified": true,
+      "status": "PASSED"
+    },
+    {
+      "id": 35,
+      "name": "Mailchimp",
+      "url_status": "REACHABLE",
+      "auth_verified": false,
+      "status": "PASSED"
+    },
+    {
+      "id": 71,
+      "name": "Notion",
+      "url_status": "REACHABLE",
+      "auth_verified": true,
+      "status": "PASSED"
+    },
+    {
+      "id": 57,
+      "name": "Bright Data",
+      "url_status": "REACHABLE",
+      "auth_verified": true,
+      "status": "PASSED"
+    },
+    {
+      "id": 15,
+      "name": "Pylon",
+      "url_status": "REACHABLE",
+      "auth_verified": true,
+      "status": "PASSED"
+    },
+    {
+      "id": 97,
+      "name": "higgsfield",
+      "url_status": "REACHABLE",
+      "auth_verified": true,
+      "status": "PASSED"
+    },
+    {
+      "id": 9,
+      "name": "Copper",
+      "url_status": "REACHABLE",
+      "auth_verified": true,
+      "status": "PASSED"
+    },
+    {
+      "id": 18,
+      "name": "Help Scout",
+      "url_status": "REACHABLE",
+      "auth_verified": true,
+      "status": "PASSED"
+    },
+    {
+      "id": 59,
+      "name": "Waterfall.io",
+      "url_status": "REACHABLE",
+      "auth_verified": true,
+      "status": "PASSED"
+    },
+    {
+      "id": 6,
+      "name": "Podio",
+      "url_status": "REACHABLE",
+      "auth_verified": true,
+      "status": "PASSED"
+    },
+    {
+      "id": 36,
+      "name": "Klaviyo",
+      "url_status": "REACHABLE",
+      "auth_verified": true,
+      "status": "PASSED"
+    },
+    {
+      "id": 69,
+      "name": "Datadog",
+      "url_status": "REACHABLE",
+      "auth_verified": true,
+      "status": "PASSED"
+    },
+    {
+      "id": 86,
+      "name": "QuickBooks",
+      "url_status": "REACHABLE",
+      "auth_verified": true,
+      "status": "PASSED"
+    },
+    {
+      "id": 67,
+      "name": "Snowflake",
+      "url_status": "REACHABLE",
+      "auth_verified": true,
+      "status": "PASSED"
+    },
+    {
+      "id": 28,
+      "name": "WhatsApp Business",
+      "url_status": "REACHABLE",
+      "auth_verified": true,
+      "status": "PASSED"
+    }
+  ]
+}
